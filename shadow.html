@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    #grad2{
+        height: 200px;
+  width: 200px;
+  background-color: red; /* For browsers that do not support gradients */
+  background-image:conic-gradient(red , yellow ,blue);
+
+    }
+    #grad3{
+        height: 150px;
+  width: 200px;
+  background-color: red; /* For browsers that do not support gradients */
+  background-image: radial-gradient(red, yellow, green);
+
+    }
+#grad1 {
+  height: 200px;
+  width: 200px;
+  background-color: red; /* For browsers that do not support gradients */
+  background-image: repeating-conic-gradient(red 10%, yellow 20%);
+  border-radius: 100%;
+}
+</style>
+</head>
+<body>
+
+<h1>Conic Gradient - Three Colors</h1>
+
+<div id="grad2"></div>
+
+<h1>radial Gradient</h1>
+<div id="grad3"></div>
+
+<h1>repeating-conic-gradient</h1>
+<div id="grad1"></div>
+
+</body>
+</html>

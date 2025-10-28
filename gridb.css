@@ -1,0 +1,37 @@
+
+h1{
+    text-align: center;
+    color: rgb(253, 125, 19);
+    
+}
+p{
+    text-align: center;
+}
+.coffee{
+  align-items: center;
+  display: grid;
+  grid-template-columns: 300px 300px 300px;
+  grid-template-rows: 200px 200px 200px;
+  background-color: rgb(252, 254, 255);
+  padding: 0px;
+  row-gap: 0px;
+  column-gap: 0px;
+  margin:0 auto;
+  width: max-content;
+}
+.coffee > div {
+  align-items: center;
+  background-color: #f1f1f1;
+  
+  padding: 10px;
+  font-size: 30px;
+  align-items: center;
+}
+img{
+    width: 200px;
+    height: 150px;
+
+}
+img:hover{
+    opacity: 0.2;
+}

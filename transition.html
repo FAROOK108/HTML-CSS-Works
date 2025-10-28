@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        
+        #div
+        {
+            width: 100px;
+            height: 100px;
+            background-color: yellow;
+            border: 1px solid black;
+            transform: rotate(35deg);
+            /* transform: translate(20px,30px); */
+        }
+        
+        #div1:hover
+        {
+            width: 300px;
+            height: 100px;
+            background-color: rgb(243, 71, 48);
+            transform: rotate(180deg);
+             /* transform: translate(20px,30px); */
+        }
+        #scale{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(237, 48, 243);
+            border: 1px solid black;
+            transform: scale(2, 1.5);
+            align-items: center;
+            justify-content: center;
+             transform: translate(20px,30px);
+        }
+        #skew{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(48, 243, 231);
+            border: 1px solid black;
+            transform: skewX(20deg);
+             /* transform: translate(20px,30px); */
+        }
+        #skewy{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(48, 243, 94);
+            border: 1px solid black;
+            transform: skewY(20deg);
+             /* transform: translate(20px,30px) */
+        }
+        #trans{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(48, 94, 243);
+            border: 1px solid black;
+            transition: width 2s;
+        }
+        #trans:hover{
+            width: 300px;
+            height: 100px;
+            background-color: rgb(243, 48, 231);
+            border: 1px solid black;
+
+        }
+        #trans1{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(243, 231, 48);
+            border: 1px solid black;
+            transition: width 2s, height 2s, background-color 2s;
+        }
+    </style>
+</head>
+<body>
+    
+    <h1>THE ROTATE() METHOD</h1>
+    <div id="div">Hello Everyone</div>
+    <div id="div1">Good Morning</div>
+    <h1>CSS SCALE FUNCTION</h1>
+    <div id="scale">THIS IS SCALE FUNCTION</div>
+    <h1>SKEW FUNCTION</h1>
+    <DIV id="skew">this is the skew x </DIV>
+    <h1>this is skew y function</h1>
+    <div id="skewy">this is skew y</div>
+    <h1>transition</h1>
+    <div id ="trans"></div>
+    <div id="trans1"></div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+button:hover{
+        
+        background-color: yellow;
+        color: red;
+        Cursor: pointer;
+    }
+input:focus{
+    background-color: rgb(238, 233, 144);
+    border: 2px solid rgb(0, 13, 128);
+}
+li:last-child{
+    color: red;
+    font-style: italic;
+}
+/* li:nth-child(3){
+    color: aliceblue;
+    font-style: italic;
+} */
+.note::before{
+    content: "⚠️ ";
+    font-weight: bold;
+    color: rgb(60, 0, 255);
+}
+    
+.note::after{
+    content: " !!!!!";
+    font-weight: bold;
+    color: rgb(255, 242, 0);
+}
+.story::first-letter{
+    font-size: 2em;
+    color: rgb(47, 0, 255);
+    font-weight: bold;
+}
+.para::first-line{
+    font-weight: bold;
+    color: rgb(13, 247, 196);
+}
+.select::selection{
+    background-color: rgb(234, 251, 0);
+    color: rgb(201, 17, 221);
+}

@@ -1,0 +1,146 @@
+
+.container {
+  display: flex;
+  height: 200px;
+  background-color: DodgerBlue;
+}
+
+.container div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.containera {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(150, 144, 238);
+  
+}
+.containera div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.containerb {
+  display: flex;
+  flex-direction: row-reverse;
+  background-color: rgb(144, 216, 238);
+  
+}
+.containerb div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.containerc {
+  display: flex;
+  flex-direction: column-reverse;
+  background-color: rgb(233, 144, 238);
+  
+}
+.containerc div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.row-wrap {
+  display: flex;
+  flex-wrap: rowrap;
+  background-color: rgb(238, 171, 144);
+  
+}
+.row-wrap div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgb(172, 144, 238);
+  
+}
+.wrap div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.wrap-reverse {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  background-color: rgb(238, 144, 210);
+  
+}
+.wrap-reverse div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.flex {
+  display: flex;
+  height: 400px;
+  flex-flow:  wrap;
+  align-content: center;
+  justify-content: center;
+  background-color: rgb(172, 144, 238);
+  
+}
+.flex div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.justify {
+  display: flex;
+  justify-content:center ;
+  background-color: DodgerBlue;
+}
+
+.justify div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
+.start {
+  display: flex;
+  height: 200px;
+  /* justify-content:end ; */
+  align-items: baseline;
+  background-color: DodgerBlue;
+}
+
+.start div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;
+}
