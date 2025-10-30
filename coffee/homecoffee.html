@@ -16,10 +16,10 @@
       <nav>
         <ul class="nav-links">
           <li><a href="#" class="active">Home</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Gallery</a></li>
-          <li><a href="#">Services</a></li>
-          <li><a href="#">Contact Us</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#service">Services</a></li>
+          <li><a href="#contact">Contact Us</a></li>
           <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a></li>
         </ul>
       </nav>
@@ -58,7 +58,7 @@
     </div>
 
     <div class="about-img">
-      <img src="about-img.png" alt="Coffee cup">
+      <img src="images/about-img.png" alt="Coffee cup">
     </div>
   </div>
 </section>
@@ -67,6 +67,7 @@
 
 
 <section class="gallery">
+  <div id="gallery"></div>
   <div class="gallery-text">
     <h2>Our <span>Gallery</span></h2>
     <p>
@@ -77,15 +78,15 @@
   </div>
 
   <div class="gallery-container">
-    <img src="img-1.png" height="340px" alt="coffee1">
-    <img src="img-2.png" height="340px"  alt="coffee2">
-    <img src="img-3.png" height="340px"   alt="coffee3">
-    <img src="img-4.png" height="340px" alt="coffee4">
-    <img src="img-5.png" height="340px"  alt="coffee5">
-    <img src="img-6.png" height="340px"  alt="coffee6">
-    <img src="img-7.png" height="340px"  alt="coffee7">
-    <img src="img-8.png" height="340px"  alt="coffee8">
-    <img src="img-9.png" height="340px"  alt="coffee8">
+    <img src="images/img-1.png" height="340px" alt="coffee1">
+    <img src="images/img-2.png" height="340px"  alt="coffee2">
+    <img src="images/img-3.png" height="340px"   alt="coffee3">
+    <img src="images/img-4.png" height="340px" alt="coffee4">
+    <img src="images/img-5.png" height="340px"  alt="coffee5">
+    <img src="images/img-6.png" height="340px"  alt="coffee6">
+    <img src="images/img-7.png" height="340px"  alt="coffee7">
+    <img src="images/img-8.png" height="340px"  alt="coffee8">
+    <img src="images/img-9.png" height="340px"  alt="coffee8">
 
     
   </div>
@@ -98,12 +99,13 @@
 
 <!-- service -->
 <section class="services">
+  <div id="service"></div>
     <h2 style="color: #f1f1f1;">Services</h2>
     <p>Typesetting industry lorem Ipsum is simply dummy text of the</p>
 
     <div class="service-container">
       <div class="service-box">
-        <img src="icon1.png" alt="">
+        <img src="images/icon1.png" alt="">
         <i class="fas fa-coffee"></i>
         <h3>Original Coffee</h3>
         <p>Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
@@ -111,7 +113,7 @@
       </div>
 
       <div class="service-box">
-        <img src="icon2.png" alt="">
+        <img src="images/icon2.png" alt="">
         <i class="fas fa-mug-hot"></i>
         <h3>20 Coffee Flavors</h3>
         <p>Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
@@ -119,7 +121,7 @@
       </div>
 
       <div class="service-box">
-        <img src="icon3.png" alt="">
+        <img src="images/icon3.png" alt="">
         <i class="fas fa-heart"></i>
         <h3>Pleasant Abient</h3>
         <p>Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
@@ -127,5 +129,32 @@
       </div>
     </div>
   </section>  
+<!-- Contact Section -->
+<section class="contact" id="contact">
+  <div id="contact"></div>
+  <div class="contact-container">
+    <h2>Contact <span>Us</span></h2>
+    <p>We’d love to hear from you! Reach out with any questions, feedback, or just to say hello.</p>
+
+    <div class="contact-content">
+      <!-- Left side: Contact Info -->
+      <div class="contact-info">
+        <h3>Get In Touch</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, Coimbatore, India</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fas fa-envelope"></i> contact@grandcoffee.com</p>
+      </div>
+
+      <!-- Right side: Contact Form -->
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
 </body>
 </html>
